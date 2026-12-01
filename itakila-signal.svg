@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+  <title id="title">ItAkIlA — signal profile</title>
+  <desc id="desc">An anonymous cyber profile in a dark, isometric digital space, with web security, OSINT and AI security as areas of interest.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="0.55" stop-color="#10162a"/>
+      <stop offset="1" stop-color="#090d19"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151f37" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#0b1222" stop-opacity=".98"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#82f7e3"/>
+      <stop offset="1" stop-color="#32b6d6"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c1a4ff"/>
+      <stop offset="1" stop-color="#7661df"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse" patternTransform="skewY(-24)">
+      <path d="M42 0H0V42" fill="none" stroke="#7a91be" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="460" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="460" rx="26" fill="url(#grid)" opacity=".7"/>
+  <path d="M0 355 1200 95M0 420 1200 160" stroke="#6b79a0" stroke-opacity=".12"/>
+  <circle cx="930" cy="198" r="150" fill="#6a55df" opacity=".08"/>
+  <circle cx="930" cy="198" r="100" fill="#39d4d0" opacity=".06"/>
+
+  <!-- Extruded profile panel -->
+  <path d="M77 76h714l34 26v284l-34 23H77l-30-23V102z" fill="#050914" stroke="#263450" stroke-width="2"/>
+  <path d="M77 76h714l34 26H107l-30 0-30 0z" fill="#1a2944" stroke="#3b5270" stroke-width="1.5"/>
+  <path d="M47 102h30v284l-30-23z" fill="#111a2d" stroke="#293953"/>
+  <path d="M77 386h714l-34 23H77l-30-23z" fill="#0b1120" stroke="#293953"/>
+  <path d="M791 76l34 26v284l-34 23V102z" fill="#11192c" stroke="#34435f"/>
+  <path d="M78 103h713v282H78z" fill="url(#card)" stroke="#39516c" stroke-width="1.5"/>
+  <path d="M78 103h713" stroke="url(#cyan)" stroke-width="2" opacity=".9"/>
+
+  <!-- Identity and welcome -->
+  <text x="124" y="151" fill="#7fe9dd" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="3">ANONYMOUS SIGNAL / 001</text>
+  <text x="120" y="226" fill="#f1f5ff" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="1">ItAkIlA</text>
+  <text x="124" y="263" fill="#a9b7d0" font-family="Consolas, 'Courier New', monospace" font-size="16">Welcome, visitor. Follow the signal.</text>
+  <path d="M124 291h360" stroke="#293851" stroke-width="1"/>
+  <circle cx="132" cy="321" r="4" fill="#80f1df"/>
+  <text x="147" y="326" fill="#b8c5dc" font-family="Consolas, 'Courier New', monospace" font-size="13">CURIOUS ABOUT THE EDGES OF SYSTEMS</text>
+
+  <!-- Interest modules -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1">
+    <path d="M124 350h143l10 8-10 24H124l-8-8v-16z" fill="#142a35" stroke="#3b9b9c"/>
+    <text x="139" y="373" fill="#a6fff0">WEB SECURITY</text>
+    <path d="M291 350h108l10 8-10 24H291l-8-8v-16z" fill="#211c38" stroke="#7869c6"/>
+    <text x="310" y="373" fill="#d4c7ff">OSINT</text>
+    <path d="M423 350h116l10 8-10 24H423l-8-8v-16z" fill="#1b263a" stroke="#6b83af"/>
+    <text x="442" y="373" fill="#c8d9ff">AI SECURITY</text>
+  </g>
+
+  <!-- Isometric signal prism -->
+  <g transform="translate(925 216)" stroke-linejoin="round">
+    <ellipse cx="0" cy="136" rx="150" ry="32" fill="#050812" opacity=".8"/>
+    <ellipse cx="0" cy="130" rx="116" ry="25" fill="none" stroke="#34d4d0" stroke-opacity=".3"/>
+    <path d="M0-103 105-43 0 17-105-43z" fill="#15243a" stroke="#73eee0" stroke-width="2"/>
+    <path d="M-105-43 0 17v121l-105-60z" fill="#101a2d" stroke="#55bfc9" stroke-width="2"/>
+    <path d="M105-43 0 17v121l105-60z" fill="#1a1a37" stroke="#a58aff" stroke-width="2"/>
+    <path d="M0-103v120M-105-43 0 17l105-60M0 17v121" fill="none" stroke="#b8fff5" stroke-opacity=".55"/>
+    <path d="M-48-70 0-43l48-27M-48-10 0 17l48-27M-48 50 0 77l48-27" fill="none" stroke="#7cdedb" stroke-opacity=".48"/>
+    <path d="M-65-20 0 18l64-37M-65 42 0 80l64-37" fill="none" stroke="#a88dff" stroke-opacity=".42"/>
+    <circle cx="0" cy="-103" r="5" fill="#a5fff3" filter="url(#glow)"/>
+    <circle cx="105" cy="-43" r="4" fill="#bda8ff"/>
+    <circle cx="-105" cy="-43" r="4" fill="#76e9de"/>
+  </g>
+
+  <!-- Small signal nodes -->
+  <g fill="none" stroke="#6c88b2" stroke-opacity=".45">
+    <path d="M820 116 864 91 898 110"/>
+    <path d="M1021 323 1061 346 1095 326"/>
+  </g>
+  <g fill="#8ceee2">
+    <circle cx="820" cy="116" r="3"/><circle cx="898" cy="110" r="3"/>
+    <circle cx="1021" cy="323" r="3"/><circle cx="1095" cy="326" r="3"/>
+  </g>
+  <text x="877" y="65" fill="#7588a9" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2">TRACE / 0x01</text>
+  <text x="1008" y="407" fill="#7588a9" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2">SIGNAL ACTIVE</text>
+</svg>

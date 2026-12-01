@@ -1,5 +1,3 @@
-<!-- Profile README draft — ready for review; not published -->
-
 <h1 align="center">ItAkIlA</h1>
 
 <p align="center">

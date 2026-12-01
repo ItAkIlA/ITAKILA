@@ -1,36 +1,22 @@
+<!-- Proposition personnalisée — à valider avant publication -->
+
 <h1 align="center">ItAkIlA</h1>
 
-<p align="center">
-  <strong>ANONYMOUS BY CHOICE · CURIOUS BY NATURE · CYBERSECURITY BY PURPOSE</strong>
-</p>
+<p align="center"><code>alias: ItAkIlA &nbsp;·&nbsp; identity: withheld</code></p>
 
-<p align="center"><code>identity: undisclosed &nbsp;|&nbsp; signal: ItAkIlA</code></p>
+<p align="center">
+  <img src="./itakila-signal.svg" alt="ItAkIlA — a 3D-inspired anonymous cyber profile" width="100%" />
+</p>
 
 ---
 
-### Welcome, visitor.
+**Welcome, visitor.** You found the signal, not the person behind it.
 
-Welcome to my corner of GitHub. I’m here to explore what lives beneath the surface of technology, follow the traces systems leave behind, and turn curiosity into a safer digital world.
+I’m drawn to the moments when a system behaves differently than expected: a request that reveals too much, a public trace that tells a larger story, an AI prompt that crosses a boundary. Each one is a reason to look closer—and to ask how that system could be made safer.
 
-### The vision
-
-Understand deeply. Question carefully. Build a future where security is part of every system—and knowledge is open to everyone.
-
-### Current signal
-
-```text
-$ interests
-  cybersecurity · ethical hacking · web security · OSINT · AI security
-
-$ principles
-  curiosity · discipline · permission · responsible knowledge-sharing
-
-$ mission
-  learn continuously → make systems safer → leave useful knowledge behind
-```
+My long view is simple: understand the hidden rules of technology well enough to help change them for the better. The exploration stays in authorized spaces; the knowledge should travel further.
 
 <p align="center">
-  <strong>Study the signal. Question the system. Leave knowledge behind.</strong>
+  <strong>The name is the trace. The work is the message.</strong><br />
+  <sub>ItAkIlA</sub>
 </p>
-
-<p align="center"><sub>Thanks for stopping by. The trail continues.</sub></p>

@@ -1,22 +1,19 @@
-<!-- Proposition personnalisée — à valider avant publication -->
-
 <h1 align="center">ItAkIlA</h1>
 
-<p align="center"><code>alias: ItAkIlA &nbsp;·&nbsp; identity: withheld</code></p>
+<p align="center"><code>ItAkIlA / cybersecurity in progress</code></p>
 
 <p align="center">
-  <img src="./itakila-signal.svg" alt="ItAkIlA — a 3D-inspired anonymous cyber profile" width="100%" />
+  <img src="./itakila-signal.svg" alt="ItAkIlA — a 3D-inspired cyber profile" width="100%" />
 </p>
 
 ---
 
-**Welcome, visitor.** You found the signal, not the person behind it.
+**Welcome, visitor.** This GitHub is my public trail under the name ItAkIlA.
 
-I’m drawn to the moments when a system behaves differently than expected: a request that reveals too much, a public trace that tells a larger story, an AI prompt that crosses a boundary. Each one is a reason to look closer—and to ask how that system could be made safer.
+I’m building my path in cybersecurity by exploring what happens at the edges of digital systems. My current interests are web application security, OSINT, and the security of AI-powered applications.
 
-My long view is simple: understand the hidden rules of technology well enough to help change them for the better. The exploration stays in authorized spaces; the knowledge should travel further.
+The long-term goal is to turn that curiosity into practical defenses and useful security work—contributing to a safer digital landscape in Morocco and beyond.
 
-<p align="center">
-  <strong>The name is the trace. The work is the message.</strong><br />
-  <sub>ItAkIlA</sub>
-</p>
+**Recruiters and collaborators:** [Connect with me on LinkedIn](https://www.linkedin.com/in/kaouthar-belkebir-ab453223b).
+
+<p align="center"><strong>The name here is ItAkIlA. The work is what matters.</strong></p>

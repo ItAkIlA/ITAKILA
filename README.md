@@ -18,7 +18,7 @@
 
 ## // whoami
 
-> **Offensive security operator based in Morocco.** I break systems on purpose — inside authorized spaces only — so the people who build them can see exactly where they fail.
+> **Offensive security operator .** I break systems on purpose  inside authorized spaces only  so the people who build them can see exactly where they fail.
 
 Penetration testing and CTF challenges are my daily driver: recon, exploitation, post-exploitation, then a clean professional report. Web vulnerabilities are home turf — SQLi, SSRF, XXE, path traversal, OS command injection, auth bypass — and I am now pushing the same offensive discipline into **AI systems**, red teaming LLM-integrated applications with a framework mapped to the OWASP Top 10 for LLM Applications.
 
@@ -129,8 +129,9 @@ Penetration testing and CTF challenges are my daily driver: recon, exploitation,
 
 **Open to red team collaborations, CTF teams and pentest opportunities.**
 
-Based in Morocco · Reach me on GitHub: [@ItAkIlA](https://github.com/ItAkIlA)
+ · Reach me on GitHub: [@ItAkIlA](https://github.com/ItAkIlA)
 
-*The quieter you become, the more you can hear.*
+*The quieter you become, the more you can hear.
+soach ni tsole*
 
 </div>
